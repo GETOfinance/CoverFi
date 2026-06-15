@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-coverfi--protocol.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://coverfi.geto.finance)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://coverfi.geto.finance)
 [![Arbitrum Sepolia](https://img.shields.io/badge/⛓_Chain-Arbitrum_Testnet_421614-F0B90B?style=for-the-badge)](https://sepolia-rollup.arbitrum.io/rpc)
 [![Tests](https://img.shields.io/badge/✅_Tests-416_Passing-00B894?style=for-the-badge)](./test)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.19-363636?style=for-the-badge&logo=solidity)](./contracts)
